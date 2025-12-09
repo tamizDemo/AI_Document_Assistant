@@ -1,0 +1,16 @@
+[
+  {
+    "name": "refund_policy",
+    "question": "Summarize the refund policy described in the uploaded documents.",
+    "expected_answer": "Refunds are allowed within 30 days when receipts are provided.",
+    "document_ids": [],
+    "ground_truth_doc_ids": []
+  },
+  {
+    "name": "warranty_scope",
+    "question": "What does the warranty cover and for how long?",
+    "expected_answer": "Warranty covers manufacturing defects for one year.",
+    "document_ids": [],
+    "ground_truth_doc_ids": []
+  }
+]
